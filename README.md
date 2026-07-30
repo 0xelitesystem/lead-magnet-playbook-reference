@@ -8,15 +8,19 @@ A lead magnet is something useful you give away for free in exchange for an emai
 
 ## What is inside
 
-- `01-what-makes-one-convert.md` the qualities of a lead magnet that works.
-- `02-formats-that-work.md` the practical formats and when to use each.
-- `03-specific-beats-broad.md` why narrowing the offer raises conversion.
-- `04-delivery-and-the-handoff.md` getting it into the subscriber's hands.
-- `05-common-mistakes.md` what kills conversion.
+- [01-what-makes-one-convert.md](01-what-makes-one-convert.md) the qualities of a lead magnet that works.
+- [02-formats-that-work.md](02-formats-that-work.md) the practical formats and when to use each.
+- [03-specific-beats-broad.md](03-specific-beats-broad.md) why narrowing the offer raises conversion.
+- [04-delivery-and-the-handoff.md](04-delivery-and-the-handoff.md) getting it into the subscriber's hands.
+- [05-common-mistakes.md](05-common-mistakes.md) what kills conversion.
 
 ## The stance
 
 This reference treats the lead magnet as a promise: it should deliver real value fast, set honest expectations for the emails that follow, and attract the people you actually want on the list. A lead magnet that pulls in the wrong people, or overpromises, costs more than it gains.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
